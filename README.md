@@ -1,1 +1,2 @@
-# thecrestandco
+# The Crest & Co — Homepage prototype
+Open index.html locally or serve this folder using any static HTTP server. On GitHub Pages choose main / root. This is a non-transactional design preview, not a live store. Demo images and example design names are illustrative, not verified products. No personal data collection, checkout, tracking or external font calls. See PROJECT.md and design-system/the-crest-co/MASTER.md.
