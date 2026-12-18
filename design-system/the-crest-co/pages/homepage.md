@@ -1,5 +1,5 @@
 # Homepage v2 — editorial commerce / anti-slop specification
-Status: proposed technical direction, implementation and visual approval pending. Supersedes v1 homepage-specific split-hero rule. Preserve the non-transactional demo constraints in AGENTS.md and PROJECT.md.
+Status: V2 HTML/CSS/JS prototype implemented; visual approval and full browser/accessibility testing pending. Supersedes v1 homepage-specific split-hero rule. Preserve the non-transactional demo constraints in AGENTS.md and PROJECT.md.
 
 ## Design principles
 - Wallpaper is the artwork. Let photos and pattern scale communicate the brand; no dashboard-like cards, generic illustrations, decorative badges, oversized headlines, repeated centered sections, glassmorphism, gratuitous gradients or pill buttons.
@@ -33,3 +33,7 @@ Status: proposed technical direction, implementation and visual approval pending
 
 ## Pre-commit acceptance
 Verify 1440, 1024, 768, 390 and 360px; no horizontal overflow, cropped text, hover-only dependency or unstable layouts. Verify keyboard navigation, visible focus, readable contrast (WCAG 2.2 AA target), pause/manual carousel, reduced motion, search dropdown, guide route and demo disclosures. Check image sizing and first-screen priority, JS syntax, relative URLs (GitHub Pages), and visual screenshot review if a browser is available. Test CLS with target <=0.1 as a future performance quality goal; do not claim measured performance without measurement. First render uses real content, no fake splash/loading screen. Keep all payment/legal/data-collection functionality off until verified. 
+
+## Implementation notes (2026-12-18)
+- V2 includes full-bleed three-scene carousel, responsive header/search/mega navigation, separate editorial guide pages, sample bag drawer, style and color filters, and distinct generated concept imagery for products and editorial sections. The hero auto-advance interval is 7s; manual operation pauses autoplay by design; playback resumes only when explicitly requested and the carousel is not hovered or focused. No user data, payments, or tracking introduced.
+- Static validation: JavaScript syntax, HTML local references and unique IDs, noindex, one H1 per page. Browser screenshot and responsive interaction verification remain pending if a working browser is unavailable; no WCAG certification or measured Web Vitals claim.
