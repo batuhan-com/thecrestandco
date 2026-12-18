@@ -13,3 +13,11 @@ Use the project-specific [homepage specification](pages/homepage.md) for hero ge
 
 ## V3 client preview direction
 Equal-width style grid and equal-height/equal-aligned Journal imagery override earlier asymmetrical layout. Color categories use locally cropped concept pattern artwork and labeled mini shade cubes in the mega menu. Use a dedicated catalog with sticky filters, real product routes, an illustrative calculator and session-only non-personal demo selection. All commercial facts remain pending; no actual sales or payment.
+
+
+## V4 — approved premium commerce direction (2026-12-18)
+- Three original hero environments, English botanical / contemporary coastal / dramatic chinoiserie. Source generation native 1672 × 941, optimized WebP, no artificial upscaling. Imagery illustrates design concepts, not verified manufacturing catalog.
+- Rotating vertical announcement strip with previous/next/pause, 6s interval, hover and keyboard focus pause, reduced-motion preference. No fabricated discounts, popularity or inventory.
+- Seasonal and coastal editorial campaigns, newsletter early access/exclusive offers, enhanced professional Trade experience, Help Center with FAQs and fixed hybrid support.
+- Bottom-left cookie controls: accept/reject/manage; preferences stored in sessionStorage only; no optional trackers. All chat and newsletter submissions are local simulations and not transmitted or persisted. Social destinations and consultation are placeholders pending company confirmation.
+- Production dependency: verified actual product imagery, manufacturing calculator/material rules, discounts/prices, trade terms, privacy/legal review, backend support, email consent and confirmed social profiles.

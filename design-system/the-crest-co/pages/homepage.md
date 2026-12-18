@@ -40,3 +40,11 @@ Verify 1440, 1024, 768, 390 and 360px; no horizontal overflow, cropped text, hov
 
 ## V3 revision
 Style tiles have equal widths and consistent aspect ratio; both Journal articles align in a two-column equal-width grid. Color discovery now uses square patterned previews with labels; selection opens the dedicated catalog with sticky selectable colors, style and pattern filters. Home hero CTAs, category cards and mega-menu links point to actual navigable pages.
+
+
+## V4 — approved premium commerce direction (2026-12-18)
+- Three original hero environments, English botanical / contemporary coastal / dramatic chinoiserie. Source generation native 1672 × 941, optimized WebP, no artificial upscaling. Imagery illustrates design concepts, not verified manufacturing catalog.
+- Rotating vertical announcement strip with previous/next/pause, 6s interval, hover and keyboard focus pause, reduced-motion preference. No fabricated discounts, popularity or inventory.
+- Seasonal and coastal editorial campaigns, newsletter early access/exclusive offers, enhanced professional Trade experience, Help Center with FAQs and fixed hybrid support.
+- Bottom-left cookie controls: accept/reject/manage; preferences stored in sessionStorage only; no optional trackers. All chat and newsletter submissions are local simulations and not transmitted or persisted. Social destinations and consultation are placeholders pending company confirmation.
+- Production dependency: verified actual product imagery, manufacturing calculator/material rules, discounts/prices, trade terms, privacy/legal review, backend support, email consent and confirmed social profiles.
