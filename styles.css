@@ -246,3 +246,5 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .review-summary .btn{width:100%;margin-block:18px 4px}
 .review-summary .demo-note{background:var(--ivory)}
 @media(max-width:800px){.review-layout{grid-template-columns:1fr;gap:24px}.review-item>a{width:100px}}
+/* Respect the intended media ratio instead of the HTML intrinsic height. */
+.product img,.journal-grid img{height:auto}
