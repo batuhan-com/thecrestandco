@@ -37,3 +37,6 @@ Verify 1440, 1024, 768, 390 and 360px; no horizontal overflow, cropped text, hov
 ## Implementation notes (2026-12-18)
 - V2 includes full-bleed three-scene carousel, responsive header/search/mega navigation, separate editorial guide pages, sample bag drawer, style and color filters, and distinct generated concept imagery for products and editorial sections. The hero auto-advance interval is 7s; manual operation pauses autoplay by design; playback resumes only when explicitly requested and the carousel is not hovered or focused. No user data, payments, or tracking introduced.
 - Static validation: JavaScript syntax, HTML local references and unique IDs, noindex, one H1 per page. Browser screenshot and responsive interaction verification remain pending if a working browser is unavailable; no WCAG certification or measured Web Vitals claim.
+
+## V3 revision
+Style tiles have equal widths and consistent aspect ratio; both Journal articles align in a two-column equal-width grid. Color discovery now uses square patterned previews with labels; selection opens the dedicated catalog with sticky selectable colors, style and pattern filters. Home hero CTAs, category cards and mega-menu links point to actual navigable pages.

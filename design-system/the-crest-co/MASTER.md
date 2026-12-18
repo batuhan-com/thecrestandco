@@ -10,3 +10,6 @@ Source: approved discussion + UI/UX Pro Max accessibility/interaction rules. The
 
 ## v2 design guardrails
 Use the project-specific [homepage specification](pages/homepage.md) for hero geometry, navigation, search, motion, composition and acceptance tests. Apply the UI, UX, Gestalt, interaction and usability principles selectively by task; hierarchy and accessibility outrank decorative novelty. Avoid repeated boxed layouts, oversized slogans, gratuitous visual effects, fabricated commercial claims and unlicensed imagery. Distinguish compact typography from inadequate readability. Motion must convey feedback or support content discovery, with reduced-motion alternatives and stable layout.
+
+## V3 client preview direction
+Equal-width style grid and equal-height/equal-aligned Journal imagery override earlier asymmetrical layout. Color categories use locally cropped concept pattern artwork and labeled mini shade cubes in the mega menu. Use a dedicated catalog with sticky filters, real product routes, an illustrative calculator and session-only non-personal demo selection. All commercial facts remain pending; no actual sales or payment.
